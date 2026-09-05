@@ -46,6 +46,8 @@ order: 4
 
 ## Conferences
 
+- A. Rumiantsev, H. C. Fu, S. Singh and **Z. Hatab**, "First Calibration and Measurement Results of a Novel Wafer-Level Single-Sweep 100 kHz-250 GHz System," _2026 106th ARFTG Microwave Measurement Conference (ARFTG)_, Los Angeles, CA, USA, 2026, pp. 1-4, doi: [10.1109/ARFTG68976.2026.11475027](https://doi.org/10.1109/ARFTG68976.2026.11475027).
+
 - **Z. Hatab** and B. Schrijver, "A Reliable 2nd-Tier Procedure for Characterizing Devices with N+1 Ports Using an N-Port VNA," _2025 55th European Microwave Conference (EuMC)_, Utrecht, Netherlands, 2025, pp. 572-575, doi: [10.23919/EuMC65286.2025.11235223](https://doi.org/10.23919/EuMC65286.2025.11235223).
 
 - A. Arsanjani, A. Abdi, **Z. Hatab**, A. B. A. Alterkawi, M. E. Gadringer and W. Bösch, "Miniaturized Ka-Band Metasurface Filter With Wide Out-of-Band Rejection up to the 5th Harmonic," _2024 54th European Microwave Conference (EuMC)_, Paris, France, 2024, pp. 188-191, doi: [10.23919/EuMC61614.2024.10732666](https://doi.org/10.23919/EuMC61614.2024.10732666).
